@@ -1,3 +1,11 @@
+# 第三方声明
+
+依赖项保留各自版权和许可条款。Common FPS 和 shsrv 的完整声明随上游源码包提供，重新分发时请保留。
+
+---
+
+## 上游英文原文
+
 # Third-party notices
 
 See CREDITS.md and LICENSE for the project terms. The corresponding source ZIP preserves the Common FPS and shsrv source notices and licenses under BuildDependencies/CommonFPS. The PS5 payload SDK is an external build dependency.

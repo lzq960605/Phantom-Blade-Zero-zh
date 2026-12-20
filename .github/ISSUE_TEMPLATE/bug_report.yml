@@ -1,42 +1,42 @@
-name: Bug report
-description: Report a Phantom Blade Zero menu problem
-title: "[Bug] "
+name: 问题反馈
+description: 反馈影之刃零菜单或翻译问题
+title: "[反馈] "
 body:
   - type: input
     id: version
     attributes:
-      label: Menu version
+      label: 菜单版本
       placeholder: v1.0.0
     validations:
       required: true
   - type: input
     id: console
     attributes:
-      label: Console model and firmware
+      label: 主机型号和固件
     validations:
       required: true
   - type: input
     id: game
     attributes:
-      label: Game title ID and version
+      label: 游戏编号与版本
       placeholder: PPSA34579 / 01.304.642
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
-      description: Include the option, value and other enabled mods.
+      label: 复现步骤
+      description: 请注明选项名称、数值及其他已启用模组。
     validations:
       required: true
   - type: textarea
     id: result
     attributes:
-      label: Expected and actual behavior
+      label: 预期与实际表现
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Screenshots, clips or log excerpts
-      description: Remove personal details before posting.
+      label: 截图、视频或日志片段
+      description: 提交前请移除个人信息。

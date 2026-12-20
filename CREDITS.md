@@ -1,3 +1,11 @@
+# 致谢
+
+菜单设计与品牌归 Ghozt910。感谢 porhe911、khalifa007、erickdavestech、John Törnblom 及 Common FPS、PS5 payload SDK、shsrv 的贡献者。
+
+---
+
+## 上游英文原文
+
 # Credits
 
 - Menu project and branding: Ghozt910.
