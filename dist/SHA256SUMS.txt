@@ -1,1 +1,1 @@
-b985f6a7eb7aa4aeaa4812ee3815831e2e74890f4683dc1b82862aef7d845546  PhantomBladeZero-v1.1.0-zh.elf
+27ba042d21c705adcf833eeaf1e670dd02be5b991b84bcaf3f8d804a63731902  PhantomBladeZero-v1.1.0-zh.elf
