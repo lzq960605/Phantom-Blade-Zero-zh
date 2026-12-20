@@ -1,6 +1,7 @@
 {
-  "runtime-wording.hpp": "6139fb0bf734ecaf167c88768fb9aea6c7daf9aef0e4768499d6c1fe4ad7faa9",
-  "original-preview/catalog.hpp": "bf1c000a0cef35c380d41c9fd3dcba346fe6ef39937e7e783e1abc4704109ca7",
-  "full-preview-model.hpp": "46e69d0149147d168822fd2e8c43d8ba40ccb5292edfabb559f8e6612132a91a",
-  "ui-full-preview.inc": "2d6642f1792ee1739ba8400efe5fe6aa8775ccbbac04940f068d32e64cbfa527"
+ "runtime-wording.hpp": "dedcaa29865b1ac395ecd8b69a0bf56bc1456a9c5440d2b69812b57e0b799ee1",
+ "original-preview/catalog.hpp": "bf1c000a0cef35c380d41c9fd3dcba346fe6ef39937e7e783e1abc4704109ca7",
+ "full-preview-model.hpp": "31524a56e976facd2ed0c5fea0087e09d00133644c2dcab011fd630c6fe868eb",
+ "ui-full-preview.inc": "f6b5acfb97e0568445a4fbf672787a343b0e227d8721bfc2f91794ab6798e80d",
+ "menu-appearance.hpp": "eaea2e578d04911da132c901f8322c0510c2d3a472969c445378ef9ae73cfb35"
 }

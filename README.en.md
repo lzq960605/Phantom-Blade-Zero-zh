@@ -1,14 +1,14 @@
-# Phantom Blade Zero
+﻿# Phantom Blade Zero
 
 ### by: Ghozt910
 
-**v1.0.0**
+**v1.1.0**
 
 A controller-operated PS5 mod menu with 42 controls across Player, Combat, Inventory, Movement and three Materials subpages. Settings includes a single Unload menu action.
 
 ![Phantom Blade Zero main menu in live gameplay](main-menu.png)
 
-*Actual v1.0.0 gameplay capture on firmware 13.60. The image shows the interface. Individual feature evidence is listed below.*
+*Actual v1.1.0 gameplay capture on firmware 13.60. The image shows the interface. Individual feature evidence is listed below.*
 
 ## Menu showcase
 
@@ -16,7 +16,7 @@ Watch the 41-second portrait UI tour of every page and all 42 controls. This is 
 
 https://github.com/user-attachments/assets/79641895-4af7-4c1c-8678-884e695c4c48
 
-## New in v1.0.0
+## New in v1.1.0
 
 - A 330 × 380 main menu with all five categories visible. Longer pages expand to show every option without scrolling.
 - Padded highlights, bold selected text, right-aligned values and descriptions below the controls.
@@ -57,7 +57,7 @@ Use an existing compatible homebrew environment, ELF loader and ps5debug-NG serv
 ## Quick start
 
 1. Start the debug service and open the supported game in normal gameplay.
-2. Load **PhantomBladeZero-v1.0.0.elf** using your existing ELF loader.
+2. Load **PhantomBladeZero-v1.1.0.elf** using your existing ELF loader.
 3. Lightly double-tap the touchpad surface to open or close the menu.
 4. Use the D-pad to select or change values, X to apply, Circle to return or close, and L1/R1 to change pages.
 5. Before replacing a running build, choose **Settings → Unload menu** and wait for the unloaded notification.
@@ -97,4 +97,4 @@ Enjoy my mod menus? ☕ Support my work and help keep the updates coming. Thanks
 
 ## Download ELF
 
-Download **PhantomBladeZero-v1.0.0.elf**, the corresponding source ZIP and **SHA256SUMS.txt** from the [v1.0.0 release](https://github.com/Ghozt910/Phantom-Blade-Zero/releases/tag/v1.0.0).
+Download **PhantomBladeZero-v1.1.0.elf**, the corresponding source ZIP and **SHA256SUMS.txt** from the [v1.1.0 release](https://github.com/Ghozt910/Phantom-Blade-Zero/releases/tag/v1.1.0).

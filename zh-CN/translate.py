@@ -1,4 +1,4 @@
-"""将上游 v1.0.0 中的菜单文本转换为简体中文，输出到新目录。"""
+"""将上游 v1.1.0 中的菜单文本转换为简体中文，输出到新目录。"""
 import hashlib
 import json
 import sys
@@ -12,9 +12,9 @@ strings = json.loads((base / "strings.json").read_text("utf8"))
 checks = json.loads((base / "files.json").read_text("utf8"))
 results = {}
 for name, pairs in strings.items():
-    data = (src / name).read_text("utf8")
+    data = (src / name).read_bytes().decode("utf8")
     if hashlib.sha256(data.encode()).hexdigest() != checks[name]:
-        sys.exit(f"文件与上游 v1.0.0 不符，停止处理 {name}")
+        sys.exit(f"文件与上游 v1.1.0 不符，停止处理 {name}")
     for key, value in pairs.items():
         token = '"' + key + '"'
         if token not in data or not value or any(c in value for c in '"\\\r\n'):
